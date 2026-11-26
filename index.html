@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Igniting Galaxy Formation, II: data</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 960px; margin: 40px auto; padding: 0 20px; color: #d4d4d4; background: #121212; }
+    h1 { font-size: 1.5em; margin-bottom: 0.2em; color: #f0f0f0; line-height: 1.3; }
+    p.subtitle { color: #999; margin-top: 0; font-size: 0.95em; }
+    p, li { line-height: 1.6; }
+    a { color: #6fa8dc; }
+    a:hover { color: #a8c8f0; }
+    a.download-btn { display: inline-block; padding: 9px 18px; background: #2b5cb8; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.95em; }
+    a.download-btn:hover { background: #3a6fd0; color: #fff; }
+    h2 { font-size: 1.2em; margin-top: 2.2em; border-top: 1px solid #333; padding-top: 1em; color: #f0f0f0; }
+    h3 { font-size: 1.0em; margin: 1.4em 0 0.6em; color: #e0e0e0; font-weight: normal; }
+    .file-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; margin-bottom: 1em; }
+    .file-card { background: #1e1e1e; border: 1px solid #333; border-radius: 6px; padding: 12px 14px; min-width: 0; }
+    .file-card a { color: #6fa8dc; text-decoration: none; font-size: 0.85em; font-family: monospace; overflow-wrap: anywhere; }
+    .file-card a:hover { text-decoration: underline; color: #a8c8f0; }
+    .file-card p { margin: 4px 0 0; font-size: 0.8em; color: #999; line-height: 1.45; }
+    code, pre { background: #1e1e1e; border-radius: 4px; font-size: 0.85em; }
+    code { padding: 1px 4px; }
+    pre { padding: 10px 14px; overflow-x: auto; border: 1px solid #333; }
+  </style>
+</head>
+<body>
+
+<h1>Igniting Galaxy Formation in the Postreionization Universe, II: Nature versus Nurture</h1>
+<p class="subtitle">Data and student guide for Moreno et al., accepted for publication in <em>The Astrophysical Journal</em></p>
+
+<p>We ask which properties, environmental or intrinsic, best discriminate 192 recently ignited halos from 18,284 gas-resolved starless halos at z = 2&ndash;6 in the FIREbox simulation. The neutral-gas reservoir discriminates them better than either kind of environment does. This is a statement about discriminating power; it does not by itself establish causation.</p>
+
+<p>The paper: <a href="https://arxiv.org/abs/2609.30267">arXiv:2609.30267</a> &middot; <a href="https://scixplorer.org/abs/2026arXiv260930267M/abstract">SciX record</a></p>
+
+<h2>Student guide</h2>
+<p>A plain-language guide to the machine-learning methods in the paper, told through an analogy about students. It needs no machine-learning background.</p>
+<p><a class="download-btn" href="student_guide.pdf">Read the student guide (PDF)</a></p>
+
+<h2>Data behind the figures</h2>
+<p>One CSV file per published data panel. Where a file has one row per halo, it covers the recently ignited halos as plotted, without halo identifiers. Figures 1&ndash;3 are images of the simulation and Figure 8 is a diagram, so they have no tables.</p>
+<h3>Figure 4: Three families compared</h3>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/figures/fig_rotation.csv" download>fig_rotation.csv</a>
+    <p>Each ignited halo relative to its matched controls along one geometric, hydrodynamic and intrinsic quantity, with the color value (191 rows)</p>
+  </div>
+</div>
+<h3>Figure 5: Enhancement relative to matched controls</h3>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/figures/fig_enh_flow.csv" download>fig_enh_flow.csv</a>
+    <p>Ratio of each ignited halo to its matched controls, one column per quantity (radial velocity: a difference) (192 rows)</p>
+  </div>
+</div>
+<h3>Figure 6: HI mass, central density and size</h3>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/figures/fig_plane.csv" download>fig_plane.csv</a>
+    <p>HI mass and central HI density of ignited halos (191 rows)</p>
+  </div>
+  <div class="file-card">
+    <a href="data/figures/fig_r50plane.csv" download>fig_r50plane.csv</a>
+    <p>HI mass and half-mass radius of ignited halos (192 rows)</p>
+  </div>
+  <div class="file-card">
+    <a href="data/figures/fig_plane_enhanced.csv" download>fig_plane_enhanced.csv</a>
+    <p>The first pair relative to matched controls (191 rows)</p>
+  </div>
+  <div class="file-card">
+    <a href="data/figures/fig_r50plane_enhanced.csv" download>fig_r50plane_enhanced.csv</a>
+    <p>The second pair relative to matched controls (192 rows)</p>
+  </div>
+</div>
+<h3>Figure 7: Nested regression</h3>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/figures/fig_regression.csv" download>fig_regression.csv</a>
+    <p>AUC of each model, its scatter across splits, and gain over the baseline (19 rows)</p>
+  </div>
+</div>
+<h3>Figure 9: Evolution with redshift</h3>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/figures/fig_evolution.csv" download>fig_evolution.csv</a>
+    <p>Median and quartiles per quantity, population and redshift (117 rows)</p>
+  </div>
+</div>
+<h3>Figure B1: Ignited halos and their own matched controls</h3>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/figures/fig_envnull_rho5.csv" download>fig_envnull_rho5.csv</a>
+    <p>Local density rho_5: ignited value, mean of controls, and ratio (192 rows)</p>
+  </div>
+  <div class="file-card">
+    <a href="data/figures/fig_envnull_PI.csv" download>fig_envnull_PI.csv</a>
+    <p>Perturbation index: ignited value, mean of controls, and ratio (192 rows)</p>
+  </div>
+  <div class="file-card">
+    <a href="data/figures/fig_envnull_Mshell.csv" download>fig_envnull_Mshell.csv</a>
+    <p>Shell gas mass: ignited value, mean of controls, and ratio (192 rows)</p>
+  </div>
+  <div class="file-card">
+    <a href="data/figures/fig_envnull_Mdot.csv" download>fig_envnull_Mdot.csv</a>
+    <p>Shell inflow rate: ignited value, mean of controls, and ratio (192 rows)</p>
+  </div>
+  <div class="file-card">
+    <a href="data/figures/fig_envnull_hi.csv" download>fig_envnull_hi.csv</a>
+    <p>HI mass: ignited value, mean of controls, and ratio (192 rows)</p>
+  </div>
+  <div class="file-card">
+    <a href="data/figures/fig_envnull_r5.csv" download>fig_envnull_r5.csv</a>
+    <p>HI half-mass radius over Rvir: ignited value, mean of controls, and ratio (192 rows)</p>
+  </div>
+</div>
+<h3>Figure C1: Stellar-age limit</h3>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/figures/fig_age_window.csv" download>fig_age_window.csv</a>
+    <p>AUC gain for each model and age limit (40 rows)</p>
+  </div>
+</div>
+<h3>Figure C2: Gas-particle floor</h3>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/figures/fig_ngas_window.csv" download>fig_ngas_window.csv</a>
+    <p>AUC gain for each model and minimum number of gas particles (40 rows)</p>
+  </div>
+</div>
+<h3>Figure C3: Resolution of individual quantities</h3>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/figures/fig_resolution.csv" download>fig_resolution.csv</a>
+    <p>Rank correlation and AUC gain against the number of particles behind each measurement (41 rows)</p>
+  </div>
+</div>
+<h3>Figure C4: HI profiles by stellar age</h3>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/figures/fig_age_extent.csv" download>fig_age_extent.csv</a>
+    <p>Median cumulative HI mass profile in four age quartiles (164 rows)</p>
+  </div>
+</div>
+
+<h3>Column names</h3>
+<ul>
+  <li><code>fig_enh_flow.csv</code>: <code>PI</code> = perturbation index; <code>rho5</code> = local galaxy density rho_5; <code>inflow</code> = shell gas inflow rate; <code>Mshell</code> = shell gas mass; <code>rhoHI0</code> = central HI density rho_HI,0; <code>comp</code> = HI half-mass radius, r_HI,50/Rvir; <code>hi</code> = HI mass; <code>vr</code> = mean radial velocity of the shell gas (halo minus mean of controls, km/s). Except for vr, each value is the halo divided by the mean of its matched controls.</li>
+  <li><code>fig_rotation.csv</code>: <code>geo</code> = local galaxy density rho_5; <code>hyd</code> = shell gas mass; <code>int</code> = HI mass; <code>col</code> = central HI density relative to the typical starless value at the same HI mass. Each value is the halo divided by the mean of its matched controls.</li>
+  <li><code>fig_envnull_r5.csv</code>: <code>r5 (file name)</code> = HI half-mass radius, r_HI,50/Rvir; this is a different quantity from rho_5</li>
+</ul>
+
+<h2>Results quoted in the text</h2>
+<div class="file-grid">
+  <div class="file-card">
+    <a href="data/tables/canonical_aucs.json" download>canonical_aucs.json</a>
+    <p>AUC of every nested model</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/imbalance_check.json" download>imbalance_check.json</a>
+    <p>Average precision, precision at 50% recall, and bootstrap intervals</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/class_imbalance_check.csv" download>class_imbalance_check.csv</a>
+    <p>The same results as a table</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/reservoir_vs_env_ci.json" download>reservoir_vs_env_ci.json</a>
+    <p>HI reservoir minus environment, with paired bootstrap intervals, by age limit and gas-particle floor</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/shell_inflow_regression.csv" download>shell_inflow_regression.csv</a>
+    <p>Shell inflow regression; the last column marks the values quoted in the paper</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/shell_inflow_r2.json" download>shell_inflow_r2.json</a>
+    <p>All values from the shell inflow script, including a linear fit not quoted in the paper</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/starless_reach_fraction.json" download>starless_reach_fraction.json</a>
+    <p>Share of starless halos reaching the HI mass typical of ignited ones, by redshift</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/hi_size_age_split.json" download>hi_size_age_split.json</a>
+    <p>HI half-mass radius relative to controls, for the younger and older halves</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/fewstar_age_cuts_inner_auc.json" download>fewstar_age_cuts_inner_auc.json</a>
+    <p>Halos with 2-10 star particles, all within 0.15 Rvir</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/particle_count_floor_auc.json" download>particle_count_floor_auc.json</a>
+    <p>Per-quantity particle-number criteria</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/size_vs_spin_concentration.json" download>size_vs_spin_concentration.json</a>
+    <p>HI half-mass radius versus spin and concentration</p>
+  </div>
+  <div class="file-card">
+    <a href="data/tables/appendix_text_numbers.json" download>appendix_text_numbers.json</a>
+    <p>Values quoted in the text of Appendix C</p>
+  </div>
+</div>
+
+<h2>Reading the files</h2>
+<p>In the CSV files, lines that start with <code>#</code> describe the file and give summary values.</p>
+<pre>import pandas as pd
+df = pd.read_csv("fig_regression.csv", comment="#")</pre>
+<p>These files hold derived measurements. They do not include simulation particle data.</p>
+
+<h2>Citation and license</h2>
+<p>If you use these files or the guide, please cite:<br>Moreno, J., et al., "Igniting Galaxy Formation in the Postreionization Universe, II: Nature versus Nurture", ApJ, accepted; arXiv:2609.30267. The journal reference will be added when available.</p>
+<p>The data files and the student guide are shared under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">Creative Commons Attribution 4.0 International license (CC BY 4.0)</a>. You may share and adapt them if you give credit.</p>
+
+<h2>References</h2>
+<ul>
+  <li>FIREbox simulation: Feldmann, R., et al. 2023, MNRAS, 522, 3831 (<a href="https://doi.org/10.1093/mnras/stad1205">doi</a>)</li>
+  <li>First paper of this series: Moreno, J., et al. 2026, ApJ, 997, 181 (<a href="https://doi.org/10.3847/1538-4357/ae29ae">doi</a>)</li>
+</ul>
+
+</body>
+</html>

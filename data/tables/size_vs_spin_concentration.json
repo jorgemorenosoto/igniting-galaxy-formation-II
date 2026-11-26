@@ -1,0 +1,47 @@
+{
+ "rank_corr_r50": {
+  "starless|spin": {
+   "raw": 0.06,
+   "partial_given_Mvir_Mgas_z": 0.118,
+   "N": 18284
+  },
+  "starless|c": {
+   "raw": -0.014,
+   "partial_given_Mvir_Mgas_z": -0.124,
+   "N": 18284
+  },
+  "ignited|spin": {
+   "raw": 0.105,
+   "partial_given_Mvir_Mgas_z": 0.151,
+   "N": 192
+  },
+  "ignited|c": {
+   "raw": -0.232,
+   "partial_given_Mvir_Mgas_z": -0.301,
+   "N": 192
+  }
+ },
+ "rank_corr_age": {
+  "spin": {
+   "raw": 0.129,
+   "given_z": 0.174,
+   "N": 192
+  },
+  "c": {
+   "raw": -0.28,
+   "given_z": -0.248,
+   "N": 192
+  },
+  "r50": {
+   "raw": 0.526,
+   "given_z": 0.617,
+   "N": 192
+  }
+ },
+ "auc": {
+  "baseline": 0.6334,
+  "r50_gain": 0.0965,
+  "spin_c_gain": 0.0736,
+  "r50_adds_over_spin_c": 0.0478
+ }
+}

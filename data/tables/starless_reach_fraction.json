@@ -1,0 +1,33 @@
+{
+ "_what": "Percent of starless halos at each redshift whose HI mass is at least a threshold set by the recently ignited halos (pooled z = 2-6). p10: the threshold exceeded by about 90% of ignited halos (quoted in the paper). median: the median ignited HI mass, for comparison. z2_below_1pct_flag = 1 means the z = 2 percentage is below 1.",
+ "n_ignited": 192,
+ "XH": 0.76,
+ "p10": {
+  "threshold_log_MHI": 6.18,
+  "percent_z6": 88.7,
+  "n_starless_z6": 6457,
+  "percent_z5": 45.5,
+  "n_starless_z5": 3729,
+  "percent_z4": 16.9,
+  "n_starless_z4": 3627,
+  "percent_z3": 7.0,
+  "n_starless_z3": 2697,
+  "percent_z2": 0.8,
+  "n_starless_z2": 1774,
+  "percent_ignited_at_or_above": 89.6,
+  "z2_below_1pct_flag": 1
+ },
+ "median": {
+  "threshold_log_MHI": 6.96,
+  "percent_z6": 16.8,
+  "n_starless_z6": 6457,
+  "percent_z5": 14.2,
+  "n_starless_z5": 3729,
+  "percent_z4": 6.8,
+  "n_starless_z4": 3627,
+  "percent_z3": 2.6,
+  "n_starless_z3": 2697,
+  "percent_z2": 0.2,
+  "n_starless_z2": 1774
+ }
+}

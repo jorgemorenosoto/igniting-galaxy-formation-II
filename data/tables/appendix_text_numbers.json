@@ -1,0 +1,9 @@
+{
+ "age100_MHI_gain": 0.101,
+ "age100_r50_gain": 0.097,
+ "age200_MHI_gain": 0.071,
+ "age200_r50_gain": 0.104,
+ "neff0_r50_gain": 0.097,
+ "neff200_r50_gain": 0.069,
+ "neff200_r50_N_ignited": 100
+}

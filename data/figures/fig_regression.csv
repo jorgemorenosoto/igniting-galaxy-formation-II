@@ -1,0 +1,30 @@
+# figure panel: fig_regression.pdf
+# produced by: regression_bar_new.py
+# analysis commit: 6e0b230
+# written: 2026-11-07 17:23 UTC
+# baseline_auc: 0.6327
+# n_models: 19
+# note: nested comparison: every model contains the baseline, so delta is measured against it and the bars do not stack
+# split_to_split_scatter: 0.0211
+# split_to_split_scatter_max: 0.0246
+# split_to_split_scatter_min: 0.0184
+model,auc,split_sd,delta_auc_over_baseline,family,n_features
+"+ M_{\rm HI}+\rho_{\rm HI,0}+r_{\rm HI,50}/R_{\rm vir} (HI reservoir)",0.8216,0.0211,0.1889,intrinsic,6
+"+ M_{\rm HI}+\Delta\log\rho_{\rm HI,0} (residual pair)",0.8138,0.0231,0.1811,intrinsic,5
+"+ M_{\rm HI}+\rho_{\rm HI,0} (HI plane)",0.7975,0.021,0.1648,intrinsic,5
+"+ \Delta\log\rho_{\rm HI,0} (dev. from starless median)",0.7586,0.021,0.1259,intrinsic,4
+"+ c_{\rm NFW}+r_{\rm HI,50}/R_{\rm vir}",0.7506,0.0205,0.1179,intrinsic,5
++ M_{\rm HI} (HI fuel),0.7332,0.0219,0.1004,intrinsic,4
+"+ r_{\rm HI,50}/R_{\rm vir} (HI size)",0.7303,0.0201,0.0976,intrinsic,4
+"+ \rho_{\rm HI,0} (central HI density)",0.7088,0.0212,0.076,intrinsic,4
++ c_{\rm NFW}+\rho_{5},0.703,0.0246,0.0703,geometric,5
++ c_{\rm NFW}+\dot{M}_{\rm in},0.6943,0.0236,0.0616,hydro,5
++ \Delta\log M_{\rm shell} (shell gas at fixed M_{\rm gas}),0.6921,0.0204,0.0594,hydro,4
++ c_{\rm NFW},0.6893,0.0216,0.0566,intrinsic,4
++ M_{\rm shell} (1-2R_{\rm vir} gas),0.6842,0.0219,0.0514,hydro,4
++ \lambda (halo spin),0.673,0.0211,0.0403,intrinsic,4
++ \langle v_r\rangle (shell),0.6674,0.0198,0.0347,hydro,4
++ \rho_{5},0.6667,0.0223,0.034,geometric,4
++ \dot{M}_{\rm in} (shell inflow),0.6563,0.0187,0.0236,hydro,4
++ {\rm PI},0.6561,0.0208,0.0234,geometric,4
+"Baseline: M_{\rm vir},M_{\rm gas},z",0.6327,0.0184,0.0,intrinsic,3

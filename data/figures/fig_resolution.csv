@@ -1,0 +1,49 @@
+# figure panel: fig_resolution.pdf
+# produced by: resolution_rho_fig.py (from particle_counts.json and particle_count_floor_auc.json)
+# analysis commit: 2da5225
+# written: 2026-11-08 20:53 UTC
+# note: a_spearman: rank correlation (value) between M_HI and rho_HI,0 in bins of the number of gas particles inside the rho_HI,0 aperture, with 95% bootstrap interval (err_low, err_high); NaN where fewer than 15 halos. b_auc_gain: AUC gain (value) over the Mvir, Mgas, z baseline with both classes restricted to halos whose own measurement rests on >= threshold gas particles, with the split-to-split scatter (err_low_or_split_sd)
+# spearman_ignited_all: 0.569
+# spearman_starless_all: 0.96
+panel,group,quantity_or_criterion,threshold_or_bin_lower_edge,n_ignited_or_n_halos,n_starless,baseline_auc,value,err_low_or_split_sd,err_high
+a_spearman,Starless,"rank correlation M_HI, rho_HI,0",1,6571,,,0.9850737102170395,0.9841847174361275,0.985786298141731
+a_spearman,Starless,"rank correlation M_HI, rho_HI,0",5,2718,,,0.9546846363265837,0.9480432909644759,0.9605058302220519
+a_spearman,Starless,"rank correlation M_HI, rho_HI,0",10,5338,,,0.8154556610902955,0.8018997701222278,0.8288942604094386
+a_spearman,Starless,"rank correlation M_HI, rho_HI,0",30,2723,,,0.6624850876987851,0.6325671554450103,0.6896998666470043
+a_spearman,Starless,"rank correlation M_HI, rho_HI,0",100,613,,,0.5462039452825409,0.4810239101711999,0.608188089893805
+a_spearman,Recently ignited,"rank correlation M_HI, rho_HI,0",1,7,,,nan,nan,nan
+a_spearman,Recently ignited,"rank correlation M_HI, rho_HI,0",5,16,,,0.6882352941176471,0.14700705240513628,0.9726843529824997
+a_spearman,Recently ignited,"rank correlation M_HI, rho_HI,0",10,46,,,0.6358926919518963,0.36886432356448917,0.8042781035187259
+a_spearman,Recently ignited,"rank correlation M_HI, rho_HI,0",30,90,,,0.2666419722599498,0.06479720193061861,0.44819684707586716
+a_spearman,Recently ignited,"rank correlation M_HI, rho_HI,0",100,32,,,0.01979472140762463,-0.3581944132636814,0.3618259960454463
+b_auc_gain,"r_HI,50/Rvir",gas count,0,192,18284,0.6334,0.0965,0.0237,
+b_auc_gain,"r_HI,50/Rvir",gas count,20,189,16914,0.6328,0.0961,0.0252,
+b_auc_gain,"r_HI,50/Rvir",gas count,40,175,13455,0.6482,0.0897,0.0252,
+b_auc_gain,"r_HI,50/Rvir",gas count,60,153,8906,0.6621,0.0798,0.0264,
+b_auc_gain,"r_HI,50/Rvir",gas count,80,132,5411,0.6738,0.0694,0.0253,
+b_auc_gain,"r_HI,50/Rvir",gas count,100,105,3432,0.6484,0.0723,0.0357,
+b_auc_gain,"rho_HI,0",gas count,0,192,18284,0.6334,0.0758,0.0247,
+b_auc_gain,"rho_HI,0",gas count,3,189,13436,0.6168,0.0689,0.0232,
+b_auc_gain,"rho_HI,0",gas count,10,168,8674,0.5873,0.0807,0.0259,
+b_auc_gain,"rho_HI,0",gas count,20,139,4842,0.5468,0.0739,0.0236,
+b_auc_gain,"rho_HI,0",gas count,30,122,3336,0.5433,0.0778,0.0284,
+b_auc_gain,"rho_HI,0",gas count,50,85,1890,0.5322,0.0719,0.035,
+b_auc_gain,"rho_HI,0",gas count,100,32,613,0.6188,0.0117,0.0408,
+b_auc_gain,M_HI,N_eff,0,192,18284,0.6334,0.1013,0.0213,
+b_auc_gain,M_HI,N_eff,50,179,16823,0.6381,0.1022,0.0231,
+b_auc_gain,M_HI,N_eff,100,164,13001,0.6514,0.0986,0.0258,
+b_auc_gain,M_HI,N_eff,150,137,7786,0.6633,0.0698,0.0263,
+b_auc_gain,M_HI,N_eff,200,100,4501,0.6674,0.0597,0.0271,
+b_auc_gain,M_HI,N_eff,300,62,1854,0.6455,0.0309,0.0387,
+b_auc_gain,"r_HI,50/Rvir",N_eff,0,192,18284,0.6334,0.0965,0.0237,
+b_auc_gain,"r_HI,50/Rvir",N_eff,50,179,16823,0.6381,0.0918,0.026,
+b_auc_gain,"r_HI,50/Rvir",N_eff,100,164,13001,0.6514,0.0918,0.0262,
+b_auc_gain,"r_HI,50/Rvir",N_eff,150,137,7786,0.6633,0.0817,0.0273,
+b_auc_gain,"r_HI,50/Rvir",N_eff,200,100,4501,0.6674,0.0693,0.0286,
+b_auc_gain,"r_HI,50/Rvir",N_eff,300,62,1854,0.6455,0.046,0.0394,
+b_auc_gain,"rho_HI,0",N_eff,0,192,18284,0.6334,0.0758,0.0247,
+b_auc_gain,"rho_HI,0",N_eff,3,185,12247,0.6128,0.0699,0.0239,
+b_auc_gain,"rho_HI,0",N_eff,10,160,8074,0.5784,0.0734,0.0219,
+b_auc_gain,"rho_HI,0",N_eff,20,132,4540,0.5629,0.0598,0.0266,
+b_auc_gain,"rho_HI,0",N_eff,30,113,3139,0.5413,0.0701,0.0308,
+b_auc_gain,"rho_HI,0",N_eff,50,77,1769,0.5163,0.0626,0.0346,

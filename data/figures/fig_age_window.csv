@@ -1,0 +1,66 @@
+# figure panel: fig_age_window.pdf
+# produced by: age_window_fig.py (from age_limit_env.json)
+# analysis commit: 6e0b230
+# written: 2026-11-07 17:07 UTC
+# environment_gain_lt100: 0.073
+# environment_gain_lt200: 0.083
+# environment_gain_lt25: 0.073
+# environment_gain_lt50: 0.061
+# environment_gain_nolimit: 0.043
+# margin_ci95_high_lt100: 0.1844
+# margin_ci95_high_lt200: 0.129
+# margin_ci95_high_lt25: 0.1789
+# margin_ci95_high_lt50: 0.211
+# margin_ci95_high_nolimit: 0.0126
+# margin_ci95_low_lt100: 0.0498
+# margin_ci95_low_lt200: 0.0207
+# margin_ci95_low_lt25: -0.0391
+# margin_ci95_low_lt50: 0.0406
+# margin_ci95_low_nolimit: -0.0148
+# note: class 0 = all 18,284 starless halos in every window; baseline Mvir, Mgas, z; 100 stratified 70/30 splits, 80 trees; the < 100 Myr column equals the paper nested regression to within 0.002 (asserted)
+# reservoir_gain_lt100: 0.188
+# reservoir_gain_lt200: 0.161
+# reservoir_gain_lt25: 0.146
+# reservoir_gain_lt50: 0.187
+# reservoir_gain_nolimit: 0.042
+age_window,n_ignited,model,family,baseline_auc,auc,split_sd,delta_auc_over_baseline
+age < 25 Myr,104,"+ M_HI + rho_HI,0 + r_HI,50 (reservoir)",intrinsic,0.602,0.748,0.031,0.146
+age < 25 Myr,104,+ rho_5 + PI + M_shell (environment),geometric+hydrodynamic,0.602,0.675,0.027,0.073
+age < 25 Myr,104,+ M_HI,intrinsic,0.602,0.689,0.032,0.087
+age < 25 Myr,104,"+ r_HI,50/Rvir",intrinsic,0.602,0.685,0.027,0.083
+age < 25 Myr,104,"+ rho_HI,0",intrinsic,0.602,0.674,0.029,0.072
+age < 25 Myr,104,+ rho_5,geometric,0.602,0.638,0.028,0.036
+age < 25 Myr,104,+ PI,geometric,0.602,0.623,0.022,0.021
+age < 25 Myr,104,+ M_shell,hydrodynamic,0.602,0.641,0.028,0.039
+age < 50 Myr,144,"+ M_HI + rho_HI,0 + r_HI,50 (reservoir)",intrinsic,0.617,0.804,0.026,0.187
+age < 50 Myr,144,+ rho_5 + PI + M_shell (environment),geometric+hydrodynamic,0.617,0.679,0.025,0.061
+age < 50 Myr,144,+ M_HI,intrinsic,0.617,0.741,0.027,0.124
+age < 50 Myr,144,"+ r_HI,50/Rvir",intrinsic,0.617,0.708,0.024,0.09
+age < 50 Myr,144,"+ rho_HI,0",intrinsic,0.617,0.694,0.026,0.076
+age < 50 Myr,144,+ rho_5,geometric,0.617,0.651,0.024,0.033
+age < 50 Myr,144,+ PI,geometric,0.617,0.636,0.024,0.019
+age < 50 Myr,144,+ M_shell,hydrodynamic,0.617,0.648,0.022,0.031
+age < 100 Myr,192,"+ M_HI + rho_HI,0 + r_HI,50 (reservoir)",intrinsic,0.633,0.822,0.02,0.188
+age < 100 Myr,192,+ rho_5 + PI + M_shell (environment),geometric+hydrodynamic,0.633,0.706,0.021,0.073
+age < 100 Myr,192,+ M_HI,intrinsic,0.633,0.735,0.022,0.101
+age < 100 Myr,192,"+ r_HI,50/Rvir",intrinsic,0.633,0.73,0.02,0.097
+age < 100 Myr,192,"+ rho_HI,0",intrinsic,0.633,0.709,0.02,0.076
+age < 100 Myr,192,+ rho_5,geometric,0.633,0.667,0.023,0.033
+age < 100 Myr,192,+ PI,geometric,0.633,0.656,0.021,0.023
+age < 100 Myr,192,+ M_shell,hydrodynamic,0.633,0.684,0.021,0.05
+age < 200 Myr,290,"+ M_HI + rho_HI,0 + r_HI,50 (reservoir)",intrinsic,0.676,0.837,0.014,0.161
+age < 200 Myr,290,+ rho_5 + PI + M_shell (environment),geometric+hydrodynamic,0.676,0.758,0.014,0.083
+age < 200 Myr,290,+ M_HI,intrinsic,0.676,0.747,0.016,0.071
+age < 200 Myr,290,"+ r_HI,50/Rvir",intrinsic,0.676,0.78,0.015,0.104
+age < 200 Myr,290,"+ rho_HI,0",intrinsic,0.676,0.745,0.018,0.069
+age < 200 Myr,290,+ rho_5,geometric,0.676,0.7,0.016,0.024
+age < 200 Myr,290,+ PI,geometric,0.676,0.703,0.018,0.027
+age < 200 Myr,290,+ M_shell,hydrodynamic,0.676,0.735,0.015,0.06
+no age limit,2593,"+ M_HI + rho_HI,0 + r_HI,50 (reservoir)",intrinsic,0.712,0.754,0.004,0.042
+no age limit,2593,+ rho_5 + PI + M_shell (environment),geometric+hydrodynamic,0.712,0.755,0.004,0.043
+no age limit,2593,+ M_HI,intrinsic,0.712,0.728,0.004,0.015
+no age limit,2593,"+ r_HI,50/Rvir",intrinsic,0.712,0.745,0.004,0.033
+no age limit,2593,"+ rho_HI,0",intrinsic,0.712,0.733,0.004,0.021
+no age limit,2593,+ rho_5,geometric,0.712,0.726,0.005,0.014
+no age limit,2593,+ PI,geometric,0.712,0.741,0.005,0.029
+no age limit,2593,+ M_shell,hydrodynamic,0.712,0.736,0.005,0.024

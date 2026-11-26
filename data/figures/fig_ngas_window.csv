@@ -1,0 +1,86 @@
+# figure panel: fig_ngas_window.pdf
+# produced by: ngas_window_fig.py (from ngas_floor_auc.json)
+# analysis commit: 7861f07
+# written: 2026-11-08 19:45 UTC
+# MHI_gain_ge1024: 0.025
+# MHI_gain_ge128: 0.101
+# MHI_gain_ge256: 0.073
+# MHI_gain_ge384: 0.057
+# MHI_gain_ge512: 0.034
+# Mshell_gain_ge1024: 0.101
+# Mshell_gain_ge128: 0.05
+# Mshell_gain_ge256: 0.047
+# Mshell_gain_ge384: 0.049
+# Mshell_gain_ge512: 0.051
+# environment_gain_ge1024: 0.141
+# environment_gain_ge128: 0.073
+# environment_gain_ge256: 0.066
+# environment_gain_ge384: 0.059
+# environment_gain_ge512: 0.074
+# margin_ci95_high_ge1024: 0.1546
+# margin_ci95_high_ge128: 0.1844
+# margin_ci95_high_ge256: 0.1746
+# margin_ci95_high_ge384: 0.1734
+# margin_ci95_high_ge512: 0.165
+# margin_ci95_low_ge1024: -0.3581
+# margin_ci95_low_ge128: 0.0498
+# margin_ci95_low_ge256: 0.0113
+# margin_ci95_low_ge384: -0.0149
+# margin_ci95_low_ge512: -0.0657
+# note: both classes restricted to N_gas >= threshold; baseline Mvir, Mgas, z; 100 stratified 70/30 splits, 80 trees; the >= 128 column equals the paper nested regression to within 0.002 (asserted); the >= 1024 column holds 18 ignited halos (baseline AUC < 0.5) and is shown for completeness only
+# r50_gain_ge1024: -0.02
+# r50_gain_ge128: 0.097
+# r50_gain_ge256: 0.079
+# r50_gain_ge384: 0.078
+# r50_gain_ge512: 0.083
+# reservoir_gain_ge1024: 0.037
+# reservoir_gain_ge128: 0.188
+# reservoir_gain_ge256: 0.158
+# reservoir_gain_ge384: 0.138
+# reservoir_gain_ge512: 0.125
+# rhoHI0_gain_ge1024: 0.033
+# rhoHI0_gain_ge128: 0.076
+# rhoHI0_gain_ge256: 0.07
+# rhoHI0_gain_ge384: 0.062
+# rhoHI0_gain_ge512: 0.059
+ngas_threshold,n_ignited,n_starless,model,family,baseline_auc,auc,split_sd,delta_auc_over_baseline
+N_gas >= 128,192,18284,"+ reservoir (M_HI+rho_HI,0+r_HI,50)",intrinsic,0.633,0.822,0.02,0.188
+N_gas >= 128,192,18284,+ environment (rho_5+PI+M_shell),geometric+hydrodynamic,0.633,0.706,0.021,0.073
+N_gas >= 128,192,18284,+ M_HI,intrinsic,0.633,0.735,0.022,0.101
+N_gas >= 128,192,18284,"+ r_HI,50/Rvir",intrinsic,0.633,0.73,0.02,0.097
+N_gas >= 128,192,18284,"+ rho_HI,0",intrinsic,0.633,0.709,0.02,0.076
+N_gas >= 128,192,18284,+ rho_5,geometric,0.633,0.667,0.023,0.033
+N_gas >= 128,192,18284,+ PI,geometric,0.633,0.656,0.021,0.023
+N_gas >= 128,192,18284,+ M_shell,hydrodynamic,0.633,0.684,0.021,0.05
+N_gas >= 256,149,7877,"+ reservoir (M_HI+rho_HI,0+r_HI,50)",intrinsic,0.615,0.773,0.021,0.158
+N_gas >= 256,149,7877,+ environment (rho_5+PI+M_shell),geometric+hydrodynamic,0.615,0.682,0.023,0.066
+N_gas >= 256,149,7877,+ M_HI,intrinsic,0.615,0.688,0.023,0.073
+N_gas >= 256,149,7877,"+ r_HI,50/Rvir",intrinsic,0.615,0.695,0.022,0.079
+N_gas >= 256,149,7877,"+ rho_HI,0",intrinsic,0.615,0.685,0.022,0.07
+N_gas >= 256,149,7877,+ rho_5,geometric,0.615,0.644,0.023,0.029
+N_gas >= 256,149,7877,+ PI,geometric,0.615,0.638,0.022,0.023
+N_gas >= 256,149,7877,+ M_shell,hydrodynamic,0.615,0.662,0.024,0.047
+N_gas >= 384,111,4077,"+ reservoir (M_HI+rho_HI,0+r_HI,50)",intrinsic,0.618,0.756,0.028,0.138
+N_gas >= 384,111,4077,+ environment (rho_5+PI+M_shell),geometric+hydrodynamic,0.618,0.677,0.031,0.059
+N_gas >= 384,111,4077,+ M_HI,intrinsic,0.618,0.676,0.03,0.057
+N_gas >= 384,111,4077,"+ r_HI,50/Rvir",intrinsic,0.618,0.696,0.03,0.078
+N_gas >= 384,111,4077,"+ rho_HI,0",intrinsic,0.618,0.68,0.03,0.062
+N_gas >= 384,111,4077,+ rho_5,geometric,0.618,0.641,0.034,0.023
+N_gas >= 384,111,4077,+ PI,geometric,0.618,0.649,0.028,0.03
+N_gas >= 384,111,4077,+ M_shell,hydrodynamic,0.618,0.667,0.028,0.049
+N_gas >= 512,78,2379,"+ reservoir (M_HI+rho_HI,0+r_HI,50)",intrinsic,0.606,0.731,0.033,0.125
+N_gas >= 512,78,2379,+ environment (rho_5+PI+M_shell),geometric+hydrodynamic,0.606,0.68,0.033,0.074
+N_gas >= 512,78,2379,+ M_HI,intrinsic,0.606,0.64,0.032,0.034
+N_gas >= 512,78,2379,"+ r_HI,50/Rvir",intrinsic,0.606,0.689,0.031,0.083
+N_gas >= 512,78,2379,"+ rho_HI,0",intrinsic,0.606,0.665,0.038,0.059
+N_gas >= 512,78,2379,+ rho_5,geometric,0.606,0.621,0.034,0.015
+N_gas >= 512,78,2379,+ PI,geometric,0.606,0.642,0.033,0.036
+N_gas >= 512,78,2379,+ M_shell,hydrodynamic,0.606,0.657,0.031,0.051
+N_gas >= 1024,18,520,"+ reservoir (M_HI+rho_HI,0+r_HI,50)",intrinsic,0.486,0.523,0.07,0.037
+N_gas >= 1024,18,520,+ environment (rho_5+PI+M_shell),geometric+hydrodynamic,0.486,0.627,0.071,0.141
+N_gas >= 1024,18,520,+ M_HI,intrinsic,0.486,0.511,0.062,0.025
+N_gas >= 1024,18,520,"+ r_HI,50/Rvir",intrinsic,0.486,0.466,0.051,-0.02
+N_gas >= 1024,18,520,"+ rho_HI,0",intrinsic,0.486,0.519,0.054,0.033
+N_gas >= 1024,18,520,+ rho_5,geometric,0.486,0.52,0.069,0.034
+N_gas >= 1024,18,520,+ PI,geometric,0.486,0.546,0.072,0.06
+N_gas >= 1024,18,520,+ M_shell,hydrodynamic,0.486,0.587,0.065,0.101

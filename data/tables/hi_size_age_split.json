@@ -1,0 +1,10 @@
+{
+ "_what": "HI half-mass radius (r_HI,50/Rvir) of recently ignited halos relative to their matched starless controls, split at the median age of the first star particle, z = 2-6. fold: halo value divided by the mean of its controls. partial_spearman_given_z: rank correlation of that ratio with age at fixed redshift.",
+ "N": 192,
+ "median_age_split_Myr": 21.4,
+ "young_half_median_fold": 0.842,
+ "young_half_pct_enhanced": 34.4,
+ "old_half_median_fold": 1.468,
+ "old_half_pct_enhanced": 81.2,
+ "partial_spearman_given_z": 0.681
+}

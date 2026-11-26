@@ -1,0 +1,17 @@
+# produced by: shell_inflow_regression.py
+# target: log10 gas inflow rate through the 1-2 Rvir shell, starless halos, z = 2-6
+# baseline: Mvir, Mgas, z; geometric: baseline plus rho_5 and PI
+# r2_rf_*: random forest, 80 trees, shuffled 5-fold cross-validation, mean over ten random seeds
+# partial_*: partial rank correlation with the inflow rate at fixed Mvir, Mgas, z
+quantity,value,role
+n_starless,18284,"sample size"
+r2_rf_baseline_mean10,0.3369,"quoted in the paper"
+r2_rf_geometric_mean10,0.5204,"quoted in the paper"
+r2_rf_gain_pct_points_mean10,18.35,"quoted in the paper"
+r2_rf_gain_pct_points_min10,17.65,"lowest of the ten seeds"
+r2_rf_gain_pct_points_max10,19.08,"highest of the ten seeds"
+partial_rho5,0.3707,"quoted in the paper"
+partial_pi,0.3931,"quoted in the paper"
+r2_baseline,0.3593,"linear fit, for comparison; not quoted"
+r2_geometric,0.505,"linear fit, for comparison; not quoted"
+r2_gain_pct_points,14.6,"linear fit, for comparison; not quoted"

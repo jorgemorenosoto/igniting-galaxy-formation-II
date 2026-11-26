@@ -1,0 +1,82 @@
+{
+ "bonferroni_note": "gain_bonf_* are the gain intervals at alpha=0.05/24, read off the bootstrap distribution, so the reported advantage is protected against having selected the best of 24 candidate models",
+ "models": [
+  {
+   "auc": 0.6327,
+   "auc_boot_hi": 0.6881,
+   "auc_boot_lo": 0.5769,
+   "auc_split_sd": 0.0184,
+   "avg_precision": 0.0238,
+   "enrichment": 2.3,
+   "gain_bonf_hi": 0.0,
+   "gain_bonf_lo": 0.0,
+   "gain_boot_hi": 0.0,
+   "gain_boot_lo": 0.0,
+   "label": "baseline",
+   "precision_at_50_recall": 0.0104
+  },
+  {
+   "auc": 0.6667,
+   "auc_boot_hi": 0.7257,
+   "auc_boot_lo": 0.6046,
+   "auc_split_sd": 0.0223,
+   "avg_precision": 0.0255,
+   "enrichment": 2.5,
+   "gain_bonf_hi": 0.1244,
+   "gain_bonf_lo": -0.0542,
+   "gain_boot_hi": 0.096,
+   "gain_boot_lo": -0.0285,
+   "label": "+ rho_5  (geometric)",
+   "precision_at_50_recall": 0.0215
+  },
+  {
+   "auc": 0.6921,
+   "auc_boot_hi": 0.7494,
+   "auc_boot_lo": 0.6307,
+   "auc_split_sd": 0.0204,
+   "avg_precision": 0.03,
+   "enrichment": 2.9,
+   "gain_bonf_hi": 0.1561,
+   "gain_bonf_lo": -0.0349,
+   "gain_boot_hi": 0.1207,
+   "gain_boot_lo": -0.0031,
+   "label": "+ dlog M_shell  (best shell)",
+   "precision_at_50_recall": 0.0284
+  },
+  {
+   "auc": 0.7332,
+   "auc_boot_hi": 0.7931,
+   "auc_boot_lo": 0.6701,
+   "auc_split_sd": 0.0219,
+   "avg_precision": 0.0474,
+   "enrichment": 4.6,
+   "gain_bonf_hi": 0.1962,
+   "gain_bonf_lo": 0.0083,
+   "gain_boot_hi": 0.1648,
+   "gain_boot_lo": 0.0391,
+   "label": "+ M_HI  (HI fuel)",
+   "precision_at_50_recall": 0.0413
+  },
+  {
+   "auc": 0.8216,
+   "auc_boot_hi": 0.8738,
+   "auc_boot_lo": 0.7626,
+   "auc_split_sd": 0.0211,
+   "avg_precision": 0.1105,
+   "enrichment": 10.6,
+   "gain_bonf_hi": 0.2979,
+   "gain_bonf_lo": 0.0789,
+   "gain_boot_hi": 0.262,
+   "gain_boot_lo": 0.1198,
+   "label": "+ HI reservoir  (headline)",
+   "precision_at_50_recall": 0.0792
+  }
+ ],
+ "n_ignited": 192,
+ "n_models_compared": 24,
+ "n_splits": 100,
+ "n_total": 18476,
+ "n_trees": 80,
+ "prevalence": 0.010392,
+ "test_size": 0.7
+}
