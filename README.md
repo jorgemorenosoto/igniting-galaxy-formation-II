@@ -6,6 +6,8 @@ Data and student guide for Moreno et al., accepted for publication in *The Astro
 
 **Paper:** [arXiv:2609.30267](https://arxiv.org/abs/2609.30267) &middot; [SciX record](https://scixplorer.org/abs/2026arXiv260930267M/abstract)
 
+This is the second paper in a series. The first is [Moreno et al. 2026, ApJ, 997, 181](https://doi.org/10.3847/1538-4357/ae29ae), "Igniting Galaxy Formation in the Postreionization Universe."
+
 We ask which properties, environmental or intrinsic, best discriminate 192 recently ignited halos from 18,284 gas-resolved starless halos at z = 2-6 in the FIREbox simulation. The neutral-gas reservoir discriminates them better than either kind of environment does. This is a statement about discriminating power; it does not by itself establish causation.
 
 ## Student guide
